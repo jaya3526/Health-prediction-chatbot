@@ -1,0 +1,138 @@
+/* General body */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f3f6f9;
+  margin: 0;
+  padding: 0;
+}
+
+/* Container for entire chat app */
+.chat-container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 10px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Header */
+.chat-container h1 {
+  text-align: center;
+  color: #2b5c91;
+  margin-bottom: 20px;
+}
+
+/* Location input */
+.location-input {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.location-input input {
+  width: 60%;
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+/* Chat box */
+.chat-box {
+  height: 500px;
+  overflow-y: auto;
+  padding: 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  background-color: #f9fafb;
+  margin-bottom: 20px;
+}
+
+/* User & Bot messages */
+.chat-message {
+  margin-bottom: 15px;
+  display: flex;
+}
+
+.chat-message.user p {
+  background-color: #2b5c91;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 20px;
+  max-width: 70%;
+  align-self: flex-end;
+  margin-left: auto;
+}
+
+.chat-message.bot {
+  flex-direction: column;
+}
+
+.chat-message.bot .bot-card {
+  background-color: #e1f0ff;
+  color: #0a3d62;
+  padding: 15px;
+  border-radius: 12px;
+  max-width: 90%;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Card sections inside bot response */
+.bot-card .card-section {
+  margin-bottom: 12px;
+}
+
+.bot-card h3 {
+  margin: 0 0 5px 0;
+  color: #1a5276;
+  font-size: 16px;
+}
+
+.bot-card p, .bot-card li {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Input area */
+.input-area {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.input-area button {
+  background-color: #2b5c91;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.input-area button:hover {
+  background-color: #1a3f6b;
+}
+
+/* Scrollbar for chat-box */
+.chat-box::-webkit-scrollbar {
+  width: 8px;
+}
+
+.chat-box::-webkit-scrollbar-thumb {
+  background-color: rgba(43, 92, 145, 0.6);
+  border-radius: 4px;
+}
+
